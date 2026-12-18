@@ -25,6 +25,8 @@ and what to change before you try again.
 
 ## Install
 
+Want to test a trial first without installing locally? [Put an idea on trial in your browser](https://socialistic.ai/en/skill/court-skill-25651b?utm_source=github&utm_medium=readme&utm_campaign=20261213-static-page-skill-creators&utm_content=hyperlink) (no signup or API key required).
+
 Paste this into Claude:
 
 ```
